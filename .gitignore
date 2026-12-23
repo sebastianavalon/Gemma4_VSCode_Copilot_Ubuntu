@@ -1,0 +1,8 @@
+# Lokalne wyniki diagnostyki i potencjalnie duże pliki pobrane podczas wdrożenia.
+/diagnostyka.txt
+/downloads/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example

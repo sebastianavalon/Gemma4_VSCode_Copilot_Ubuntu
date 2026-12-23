@@ -1,0 +1,11 @@
+# Tylko Windows + WSL2; NIE stosować w natywnym Ubuntu.
+# W pliku %USERPROFILE%\.wslconfig połączyć ustawienia, NIE zastępować całego pliku.
+# Stosować wyłącznie, gdy bieżący limit wymaga zmiany. Sprawdzić CPU/RAM.
+[wsl2]
+memory=72GB
+processors=14
+swap=16GB
+localhostForwarding=true
+
+[experimental]
+autoMemoryReclaim=gradual
